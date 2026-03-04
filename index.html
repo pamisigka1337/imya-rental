@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Загрузка фотографий</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Добавление фотографий</h1>
+      <p class="subtitle">Выберите изображения, чтобы они загрузились и отобразились в предпросмотре.</p>
+
+      <label class="upload-zone" id="uploadZone" for="photoInput">
+        <input id="photoInput" type="file" accept="image/*" multiple />
+        <span>Перетащите фото сюда или нажмите для выбора</span>
+      </label>
+
+      <p id="status" class="status" role="status" aria-live="polite"></p>
+
+      <section>
+        <h2>Предпросмотр</h2>
+        <div id="previewGrid" class="preview-grid" aria-label="Предпросмотр выбранных изображений"></div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
